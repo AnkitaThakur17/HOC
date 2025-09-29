@@ -3,6 +3,7 @@ import Ref from "./components/Ref";
 import Forward from "./components/Forward";
 import Card from "./components/Card";
 import withBorder from "./components/WithBorder";
+import Parent from "./components/Pure";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -57,6 +58,7 @@ const FancyCard = withBorder(Card);
       {/* HOC Wrapped Card */}
       <FancyCard title="Fancy Card" description="This card is wrapped by HOC with border!" />
     </div>
+    <Parent/>
 </>
   );
 }
